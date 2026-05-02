@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: white;
+  align-items: center;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  padding: 50px;
+  background-image: url(./slider.jpg);
+  color: white;
+}
+
+.hero-text {
+  flex:auto;
+  padding: 20px;
+  
+}
+
+.hero-img img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+/* Menu */
+.menu {
+  padding: 50px;
+  text-align: center;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Banner */
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit:fill;
+}
+
+/* News */
+.news {
+  padding: 50px;
+  text-align: center;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.news-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  background: black;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
